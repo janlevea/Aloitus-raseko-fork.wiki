@@ -37,6 +37,8 @@ try:
     file_to_use.close() # Suljetaan tiedosto
 except:
     print("Tiedosto on jo olemassa") # Tiedosto olemassa tai muu virhe
+finally:
+    file.close()
 ```
 
 ## Sanakirjan tallennus JSON-tiedostoksi
