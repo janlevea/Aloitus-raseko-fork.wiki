@@ -39,3 +39,23 @@ def datediff(d1, d2):
     difference = abs((d2 - d1).days)
     return difference
 ```
+
+# Kahden kellonajan välinen ero tunteina
+```Python
+# Funktio, joka laskee kahden kellonajan välisen eron tunteina
+def timediff(t1, t2):
+    """Calculates the difference between two times in hours
+
+    Args:
+        t1 (str): Time in format hh:mm:ss
+        t2 (str): Time in format hh:mm:ss
+
+    Returns:
+        float: Time difference in hours
+    """    
+    t1 = datetime.datetime.strptime(t1, '%H:%M:%S')
+    t2 = datetime.datetime.strptime(t2, '%H:%M:%S')
+    seconds = abs((t2 - t1).seconds)
+    hours = seconds / 3600
+    return hours
+```
