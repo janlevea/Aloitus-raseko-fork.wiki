@@ -39,6 +39,8 @@ except:
     print("Tiedosto on jo olemassa") # Tiedosto olemassa tai muu virhe
 ```
 
+## Sanakirjan tallennus JSON-tiedostoksi
+Perinteisellä tavalla toteutettu tallennus näyttää seuraavalta:
 ```Python
 # Kirjoitetaan tiedostoon JSON-objekti
 file_to_use = open("kuntoilijat.json", "w")
