@@ -49,3 +49,13 @@ json.dump(jumppari, file_to_use, indent=4)
 # indent=4 objektin sisältö tulee eri riveille sisennettynä (ilman indenttiä, koko kasa tulee yhdelle riville)
 file_to_use.close()
 ```
+
+## JSON-tiedoston lukeminen takaisin sanakirjaksi
+Perinteisellä tavalla toteutettuna lukuoperaatio on seuraava:
+```Python
+# Luetaan tiedostosta JSON-objekti
+file_to_use = open("kuntoilijat.json", "r")
+data = json.load(file_to_use)
+file_to_use.close()
+print("Luettu data:", data)
+```
