@@ -1,2 +1,2 @@
 # Javascript Object Notation
-JSON on menetelmä objektien ominaisuuksien tallentamiseen avain-arvo-pareina.
+JSON on menetelmä objektien ominaisuuksien tallentamiseen avain-arvo-pareina. JSON-objektit ovat tekstimuotoisia (merkkijonoja) ja ne voidaan tallentaa suoraan tekstitiedostoon joko yksittäisinä objekteina tai objekteista muodostuvana listana. JSON-tuki on Pythonin sisäänrakennettu kirjasto.
