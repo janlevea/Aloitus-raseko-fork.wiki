@@ -26,3 +26,24 @@ JSON-muotoon muuttaminen on perusteltua silloin, kun tiedot halutaan tallentaa t
 `'x'` | Luontitila (create): Luo uuden tiedoston, antaa virheen, jos ennestään olemassa.
 
 Edellisiin moodeihin voidaan vielä yhdistää `t` -tekstimuoto tai `b` -binäärimuoto. Tekstimuoto on oletus.
+
+## Uuden tiedoston luominen
+Perinteistä tapaa noudattaen uusi tiedosto voidaan luoda seuraavasti:
+
+```Python
+# Luodaan tiedosto
+try:
+    file_to_use = open("kuntoilijat.json", "x")
+    file_to_use.close() # Suljetaan tiedosto
+except:
+    print("Tiedosto on jo olemassa") # Tiedosto olemassa tai muu virhe
+```
+
+```Python
+# Kirjoitetaan tiedostoon JSON-objekti
+file_to_use = open("kuntoilijat.json", "w")
+# Muutetaan sanakirja JSON-muotoon ja tallennetaan tiedostoon
+json.dump(jumppari, file_to_use, indent=4) 
+# indent=4 objektin sisältö tulee eri riveille sisennettynä (ilman indenttiä, koko kasa tulee yhdelle riville)
+file_to_use.close()
+```
