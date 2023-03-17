@@ -69,3 +69,39 @@ Seuraavassa esimerkissä on käytetty `with`-rakennetta, joka huolehtii automaat
 with open('kuntoilijat.json', 'a') as file_to_use:
     json.dump(jumppari2, file_to_use, indent=4)
 ```
+
+## Useamman sanakirjan tallennus JSON-tiedostoksi
+Sanakirjoista voi muodostaa listan. Listaa puolestaan voi käyttää pinona, josta saadaan ensimmäisenä sinne viimeksi lisätty sanakirja. Luodaan rakenne esim. seuraavasti:
+```Python
+# Luodaan tyhjä lista pinon perustaksi
+jumppari_lista = []
+
+# Määritellään Python sanakirjat
+jumppari = {
+    'nimi': 'Erkki',
+    'pituus': 171,
+    'paino': 75.5, 
+}
+jumppari2 = {
+    'nimi': 'Essi',
+    'pituus': 165,
+    'paino': 60.5,
+}
+
+# Lisätään jumpparit listaan
+jumppari_lista.append(jumppari)
+jumppari_lista.append(jumppari2)
+print(jumppari_lista)
+
+# Avataan tiedosto kirjoitustilaan ja tallennetaan lista
+with open('kuntoilijat.json', 'w') as file:
+    json.dump(jumppari_lista, file, indent=4)
+
+# Avataan tiedosto lukutilaan
+with open('kuntoilijat.json', 'r') as file:
+    read_data = json.load(file) # Luetaan lista
+    last_data = read_data[-1] # Haetaan viimeinen alkio listasta
+    print(last_data) # Tulostetaan viimeinen alkio
+```
+
+> :bulb: Jos haluaa tehdä JSON-objektilistasta helposti luettavan voi lisätä sarkauksen dump-komentoon: `json.dump(jumppari_lista, file, indent=4)` jolloin saadaan 4 välilyönnin mittainen sisennys.
