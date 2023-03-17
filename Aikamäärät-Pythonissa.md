@@ -38,6 +38,9 @@ def datediff(d1, d2):
     d2 = datetime.datetime.strptime(d2, '%Y-%m-%d')
     difference = abs((d2 - d1).days)
     return difference
+
+ero = datediff('2023-03-17', '2023-01-20')
+print(f"Ero päivinä: {ero}pv")
 ```
 
 # Kahden kellonajan välinen ero tunteina
@@ -58,4 +61,7 @@ def timediff(t1, t2):
     seconds = abs((t2 - t1).seconds)
     hours = seconds / 3600
     return hours
+
+kesto = timediff('10:00:00', '14:30:00')
+print(f"Kesto: {kesto}h")
 ```
