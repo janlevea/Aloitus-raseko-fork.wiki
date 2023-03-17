@@ -65,3 +65,4 @@ def timediff(t1, t2):
 kesto = timediff('10:00:00', '14:30:00')
 print(f"Kesto: {kesto}h")
 ```
+Päivämäärien muotoilussa ja käsitelyssä käytettävät muotoilumerkit [löytyvät täältä](https://www.w3schools.com/python/python_datetime.asp).
