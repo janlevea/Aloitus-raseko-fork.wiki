@@ -23,3 +23,6 @@ JSON-muotoon muuttaminen on perusteltua silloin, kun tiedot halutaan tallentaa t
 `'r'` | Lukutila (moodi = read): Tiedostoa voi vain lukea, mutta ei muokata.
 `'w'` | Kirjoitustila (write): Tiedosto ylikirjoitetaan, vanhat tiedot häviävät.
 `'a'` | Lisäystila (append): Tallennus tapahtuu tiedoston loppuun, vanhat tiedot säilyvät.
+`'x'` | Luontitila (create): Luo uuden tiedoston, antaa virheen, jos ennestään olemassa.
+
+Edellisiin moodeihin voidaan vielä yhdistää `t` -tekstimuoto tai `b` -binäärimuoto. Tekstimuoto on oletus.
