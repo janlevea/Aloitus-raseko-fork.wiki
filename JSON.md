@@ -105,3 +105,18 @@ with open('kuntoilijat.json', 'r') as file:
 ```
 
 > :bulb: Jos haluaa tehdä JSON-objektilistasta helposti luettavan voi lisätä sarkauksen dump-komentoon: `json.dump(jumppari_lista, file, indent=4)` jolloin saadaan 4 välilyönnin mittainen sisennys.
+
+```json
+[
+    {
+        "nimi": "Erkki",
+        "pituus": 171,
+        "paino": 75.5
+    },
+    {
+        "nimi": "Essi",
+        "pituus": 165,
+        "paino": 60.5
+    }
+]
+```
